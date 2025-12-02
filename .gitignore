@@ -1,0 +1,21 @@
+# Python / env
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Data
+data/raw/
+data/synthetic/*.csv
+
+# Models
+models/structural_model.pt
+models/text_model/
+
+# uv / misc
+uv.lock

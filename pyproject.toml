@@ -1,0 +1,29 @@
+[project]
+name = "APAN5560_PROJECT"
+version = "0.1.0"
+description = "APAN5560 project: synthetic high-risk supply chain event generator with FastAPI."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+# Core runtime dependencies
+dependencies = [
+    "fastapi[standard]>=0.116.2",
+    "numpy>=1.26.5",
+    "spacy>=3.6.1",
+    "torch>=2.4",
+    "torchvision>=0.19",
+    "pillow>=10.2",
+    "tqdm>=4.66",
+    "pip",
+    "uvicorn[standard]>=0.30",
+    "pandas>=2.2",
+    "pydantic>=2.7,<3.0",
+    "transformers>=4.40",
+    "scikit-learn>=1.5",
+    "ipykernel>=7.1.0",
+    "jupyterlab>=4.5.0",
+    "accelerate>=0.26.0",
+    "ipywidgets>=8.1.8",
+]
+
